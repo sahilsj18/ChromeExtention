@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body style="width:300px;font-family:Arial;padding:12px">
+  <h3 style="margin:0 0 10px 0">Maps Scraper v2.0</h3>
+  <p style="font-size:12px;color:#666;margin:0 0 15px 0">
+    Extracts business names and phone numbers from Google Maps search results.
+  </p>
+
+  <div id="controls" style="display:flex;gap:8px;margin-bottom:12px">
+    <button id="start" style="flex:1;padding:10px;font-size:14px;background:#4285f4;color:white;border:none;border-radius:4px;cursor:pointer;font-weight:500">
+      Start Scraping
+    </button>
+    <button id="stop" style="flex:1;padding:10px;font-size:14px;background:#ea4335;color:white;border:none;border-radius:4px;cursor:pointer;display:none;font-weight:500">
+      Stop
+    </button>
+  </div>
+
+  <div id="counter" style="background:#f0f0f0;padding:10px;border-radius:4px;text-align:center;margin-bottom:12px;display:none">
+    <p style="margin:0;font-size:28px;font-weight:bold;color:#4285f4" id="count">0</p>
+    <p style="margin:5px 0 0 0;font-size:11px;color:#666">Businesses Scraped</p>
+  </div>
+
+  <p id="status" style="font-size:11px;color:#999;margin:0;text-align:center;min-height:20px"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
